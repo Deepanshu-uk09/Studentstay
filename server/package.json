@@ -1,0 +1,16 @@
+{
+  "name": "stay-path-finder-server",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Backend server for Stay Path Finder",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5"
+  }
+}
+
